@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="robots" content="noindex" />
+    <title>Trading Journal</title>
+    <link rel="icon" href="/Trade-Journal/journal-next/favicon.ico" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+(function () {
+  function underPagesBase(pathname, base) {
+  	const b = base.charAt(base.length - 1) === "/" ? base : base + "/";
+  	return pathname === b.slice(0, -1) || pathname.indexOf(b) === 0;
+  }
+  var BASE = "/Trade-Journal/journal-next/", TAGS = [{"tag":"script","attrs":{"type":"module","crossorigin":"","src":"/Trade-Journal/journal-next/assets/pages-CQ8a5ksi.js"}},{"tag":"link","attrs":{"rel":"stylesheet","crossorigin":"","href":"/Trade-Journal/journal-next/assets/pages-if6Hxw88.css"}}], T = {"title":"Page not found","text":"This address is not part of the site.","link":"Open the journal"};
+  if (underPagesBase(window.location.pathname, BASE)) {
+    for (var i = 0; i < TAGS.length; i++) { var el = document.createElement(TAGS[i].tag), a = TAGS[i].attrs; for (var k in a) el.setAttribute(k, a[k]); document.head.appendChild(el); }
+    return;
+  }
+  document.title = T.title;
+  var box = document.createElement("div"); box.id = "notFound"; box.setAttribute("style", "font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:420px;margin:18vh auto;padding:0 24px;text-align:center;color:#1c2430");
+  var h = document.createElement("h1"); h.textContent = T.title; h.setAttribute("style", "font-size:22px;margin:0 0 10px");
+  var p = document.createElement("p"); p.textContent = T.text; p.setAttribute("style", "font-size:15px;line-height:1.6;margin:0 0 18px;color:#52606d");
+  var l = document.createElement("a"); l.textContent = T.link; l.href = BASE; l.setAttribute("style", "color:#047857;font-weight:700");
+  box.appendChild(h); box.appendChild(p); box.appendChild(l); document.getElementById("root").appendChild(box);
+})();
+    </script>
+  </body>
+</html>
